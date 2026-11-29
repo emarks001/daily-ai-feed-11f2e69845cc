@@ -20,6 +20,16 @@
 <itunes:block>Yes</itunes:block>
 <!-- EPISODES: newest first. The daily task inserts new <item> blocks directly below this line. Keep at most 30. -->
 <item>
+<title>Nov 29, 2026 – How Personal AI Agents Expose Corporate Data</title>
+<description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
+<pubDate>Sun, 29 Nov 2026 06:26:17 -0600</pubDate>
+<guid isPermaLink="false">daily-ai-2026-11-29</guid>
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1fUJq0FTNW7zZTOU48M0z9WJbFfuMzn45" length="7668960" type="audio/mpeg"/>
+<itunes:duration>42:34</itunes:duration>
+<itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Nov 28, 2026 – Why AI Models Are Thinking Less</title>
 <description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
 <pubDate>Sat, 28 Nov 2026 06:24:42 -0600</pubDate>
