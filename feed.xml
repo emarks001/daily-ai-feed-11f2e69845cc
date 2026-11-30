@@ -20,6 +20,16 @@
 <itunes:block>Yes</itunes:block>
 <!-- EPISODES: newest first. The daily task inserts new <item> blocks directly below this line. Keep at most 30. -->
 <item>
+<title>Nov 30, 2026 – Why AI Output Overwhelms Human Verification</title>
+<description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
+<pubDate>Mon, 30 Nov 2026 06:27:00 -0600</pubDate>
+<guid isPermaLink="false">daily-ai-2026-11-30</guid>
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1ceHrsSidj_BEn6sdNEH7Qlr0x7ys_IVd" length="8494403" type="audio/mpeg"/>
+<itunes:duration>47:09</itunes:duration>
+<itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Nov 29, 2026 – How Personal AI Agents Expose Corporate Data</title>
 <description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
 <pubDate>Sun, 29 Nov 2026 06:26:17 -0600</pubDate>
