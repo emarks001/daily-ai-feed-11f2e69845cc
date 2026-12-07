@@ -20,6 +20,16 @@
 <itunes:block>Yes</itunes:block>
 <!-- EPISODES: newest first. The daily task inserts new <item> blocks directly below this line. Keep at most 30. -->
 <item>
+<title>Dec 7, 2026 – Azure API Flaws and Enterprise AI ROI</title>
+<description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
+<pubDate>Mon, 07 Dec 2026 06:26:00 -0600</pubDate>
+<guid isPermaLink="false">daily-ai-2026-12-07</guid>
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1qjU394LekCuxG3RKeloUeju6yoQrp8Zx" length="8104914" type="audio/mpeg"/>
+<itunes:duration>45:01</itunes:duration>
+<itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Dec 6, 2026 – FBI Warns AI Agents Automate Cyberattacks</title>
 <description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
 <pubDate>Sun, 06 Dec 2026 06:19:34 -0600</pubDate>
