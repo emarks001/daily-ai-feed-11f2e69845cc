@@ -20,6 +20,16 @@
 <itunes:block>Yes</itunes:block>
 <!-- EPISODES: newest first. The daily task inserts new <item> blocks directly below this line. Keep at most 30. -->
 <item>
+<title>Dec 13, 2026 – Securing Microsoft Copilot Code Deployments</title>
+<description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
+<pubDate>Sun, 13 Dec 2026 06:27:59 -0600</pubDate>
+<guid isPermaLink="false">daily-ai-2026-12-13</guid>
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1p7f8IL_jr0GHI1Gu4JGjhAkXWrAKjsog" length="7105261" type="audio/mpeg"/>
+<itunes:duration>39:28</itunes:duration>
+<itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Dec 12, 2026 – How Attackers Hijack Enterprise AI Agents</title>
 <description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
 <pubDate>Sat, 12 Dec 2026 06:25:46 -0600</pubDate>
