@@ -20,6 +20,16 @@
 <itunes:block>Yes</itunes:block>
 <!-- EPISODES: newest first. The daily task inserts new <item> blocks directly below this line. Keep at most 30. -->
 <item>
+<title>Dec 20, 2026 – Visual ChatGPT and Microsoft Admin Deadlines</title>
+<description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
+<pubDate>Sun, 20 Dec 2026 16:25:14 -0600</pubDate>
+<guid isPermaLink="false">daily-ai-2026-12-20</guid>
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1eUbElOb8r4Sifl5TUiLg3FfSiqUecv29" length="6053101" type="audio/mpeg"/>
+<itunes:duration>33:37</itunes:duration>
+<itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Dec 14, 2026 – The Enterprise AI Spend Paradox</title>
 <description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
 <pubDate>Mon, 14 Dec 2026 06:20:00 -0600</pubDate>
@@ -306,16 +316,6 @@
 <guid isPermaLink="false">daily-ai-2026-11-02</guid>
 <enclosure url="https://drive.google.com/uc?export=download&amp;id=1KNLxFj9PLTTlm7IuH6m1_DHprYVAnLfO" length="9674693" type="audio/mpeg"/>
 <itunes:duration>23:01</itunes:duration>
-<itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>Nov 1, 2026 – AI Drug Discovery and Linux Kernel Exploits</title>
-<description>Daily AI podcast episode for CIOs and IT leaders, generated in NotebookLM.</description>
-<pubDate>Sun, 01 Nov 2026 06:30:00 -0600</pubDate>
-<guid isPermaLink="false">daily-ai-2026-11-01</guid>
-<enclosure url="https://drive.google.com/uc?export=download&amp;id=1tnhPmfFkhtMlGVs4-9Mb4VStWGTc_Ccg" length="8916620" type="audio/mpeg"/>
-<itunes:duration>29:42</itunes:duration>
 <itunes:image href="https://emarks001.github.io/daily-ai-feed-11f2e69845cc/cover.jpg"/>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
